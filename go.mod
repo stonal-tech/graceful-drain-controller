@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/go-logr/logr v1.4.4
-	github.com/urfave/cli/v3 v3.16.0
+	github.com/urfave/cli/v3 v3.16.1
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
 	k8s.io/client-go v0.38.0
